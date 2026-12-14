@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Anosys-AI/anosys-apps.git
-    commit_sha: e8bb592d62054ed5383f2fff84f1d3405b6eaf5c  # busy-bar-visitors-v0.3.2
+    commit_sha: c16d823e866990b2c1a3c905a64f3beb5b711edf  # busy-bar-visitors-v0.3.3
     subdir: busy-bar/visitors
 
 category: dev-monitoring
@@ -44,8 +44,8 @@ controls:
   back: "One step out. From the live view it closes the app."
 
 changelog: |
-  First release in the catalog: one pixel per bar, setup from the app's settings, skins and layouts, visitor
-  cards with the page opened, today's last 100 visits on the wheel, per-domain totals, and demo mode.
+  Works with BUSY Bar firmware 1.6.2: the loading screen shows again. Firmware 1.6.2 rejects a screen update when two
+  of its parts share a name, and the loading screen used the same name for the logo on both displays.
 
 screenshots:
   - catalog/screenshots/live-total.png
