@@ -2,7 +2,7 @@ sourcecode:
   type: git
   location:
     origin: https://github.com/Anosys-AI/anosys-apps.git
-    commit_sha: 663bc5756d6efc52a08f7fa9da2452aaaa7dae99  # busy-bar-visitors-v0.4.0
+    commit_sha: 53beae2f40a2a4db976ae281afaa232ff93731af  # busy-bar-visitors-v0.4.1
     subdir: busy-bar/visitors
 
 category: dev-monitoring
